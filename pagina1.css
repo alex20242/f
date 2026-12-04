@@ -1,0 +1,150 @@
+body{
+background: linear-gradient(to right, rgb(186, 150, 247), rgb(220, 225, 255), rgb(135, 170, 250));
+}
+
+.titulo{
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif  ;
+}
+
+
+.texto{
+    border: 2px solid #000000;
+    padding: 20px;
+    background-color: #f5f5f5;
+    border-radius: 10px;
+    text-align: center;
+    margin: auto;
+    margin-bottom: 8px;
+    max-width: 500px;
+    height: auto;
+    display: block;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif  ;
+    
+}
+
+.texto2ybotones {
+    border: 2px solid #000000;
+    padding: 20px;
+    background-color: #f5f5f5;
+    border-radius: 10px;
+    text-align: center;
+    margin: 0 auto 8px auto; 
+    max-width: 500px;     
+    height: auto;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.boton1{
+
+    color:crimson;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    border: 2px solid #000000;
+    padding: 6px 7px;
+    margin: 8px
+}
+
+.boton2{
+
+    color:crimson;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    border: 2px solid #000000;
+    padding: 6px 7px;
+    margin: 8px
+}
+
+.boton3{
+
+    color:crimson;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    border: 2px solid #000000;
+    padding: 6px 7px;
+    margin: 8px
+}
+
+.boton4{
+
+    color:crimson;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    border: 2px solid #000000;
+    padding: 6px 7px;
+    margin: 8px
+}
+
+.boton5{
+
+    color:crimson;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    border: 2px solid #000000;
+    padding: 6px 7px;
+    margin: 8px
+}
+
+.boton6{
+
+    color:crimson;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    border: 2px solid #000000;
+    padding: 6px 7px;
+    margin: 8px
+}
+
+.boton7{
+
+    color:crimson;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    border: 2px solid #000000;
+    padding: 6px 7px;
+    margin: 8px
+}
+
+.boton8{
+
+    color:crimson;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    border: 2px solid #000000;
+    padding: 6px 7px;
+    margin: 8px
+}
+
+.boton9{
+
+    color:crimson;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    border: 2px solid #000000;
+    padding: 6px 7px;
+    margin: 8px
+}
+
+.boton10{
+
+    color:crimson;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    border: 2px solid #000000;
+    padding: 6px 7px;
+    margin: 8px
+}
